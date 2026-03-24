@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor Números - Romanos\bin\Debug\net10.0-windows\Conversor Números - Romanos.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor Números - Romanos\bin\Debug\net10.0-windows\Conversor Números - Romanos.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor Números - Romanos\bin\Debug\net10.0-windows\Conversor Números - Romanos.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor Números - Romanos\bin\Debug\net10.0-windows\Conversor Números - Romanos.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor Números - Romanos\bin\Debug\net10.0-windows\Conversor Números - Romanos.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor Números - Romanos\obj\Debug\net10.0-windows\Conversor Números - Romanos.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor Números - Romanos\obj\Debug\net10.0-windows\Conversor Números - Romanos.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor Números - Romanos\obj\Debug\net10.0-windows\Conversor Números - Romanos.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor Números - Romanos\obj\Debug\net10.0-windows\Conversor Números - Romanos.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor Números - Romanos\obj\Debug\net10.0-windows\Conversor Números - Romanos.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor Números - Romanos\obj\Debug\net10.0-windows\refint\Conversor Números - Romanos.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor Números - Romanos\obj\Debug\net10.0-windows\Conversor Números - Romanos.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor Números - Romanos\obj\Debug\net10.0-windows\Conversor Números - Romanos.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Conversor Números - Romanos\obj\Debug\net10.0-windows\ref\Conversor Números - Romanos.dll
